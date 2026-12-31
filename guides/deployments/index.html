@@ -139,10 +139,16 @@
                 <td><strong>Zero external internet</strong></td>
               </tr>
               <tr>
-                <td><strong>Confidential Compute</strong></td>
-                <td>Frontier or classified models on untrusted hosts</td>
-                <td>Attested AMD SEV-SNP / Intel TDX + NVIDIA Confidential GPU enclaves</td>
-                <td>On-prem KMS or attested lease</td>
+                <td><strong>Confidential Compute &amp; Mode C-Lite</strong></td>
+                <td>Cloud / on-prem Confidential VMs with standard PCIe GPUs</td>
+                <td>Attested AMD SEV-SNP / Intel TDX (<code>seal.attest</code>) + <code>BlindedPciSession</code> zero-covariance PCIe offload</td>
+                <td>On-prem KMS or attested KEK lease (~4 KB)</td>
+              </tr>
+              <tr>
+                <td><strong>Untrusted No-TPM / No-TEE Space-Hard</strong></td>
+                <td>Consumer laptops, bare-metal dev boxes, unmanaged edge nodes</td>
+                <td>Space-Hard AONT cross-tensor slot entanglement + &lt;1 KB Split Policy-Epoch Micro-Anchor + White-Box Traitor Tracing</td>
+                <td>Optional &lt;1 KB epoch share</td>
               </tr>
             </tbody>
           </table>

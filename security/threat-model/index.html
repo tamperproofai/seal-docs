@@ -185,10 +185,28 @@
                 <td><span class="badge badge--lime">Cryptographically Blocked</span></td>
               </tr>
               <tr>
-                <td><strong>Live Ring-0 DRAM / VRAM Inspection</strong></td>
-                <td>High friction (masked execution &amp; probe detection)</td>
-                <td>High friction (keys scrubbed pre-inference)</td>
-                <td><span class="badge badge--lime">Hardware Encrypted</span> (SEV-SNP / TDX + H100 CC)</td>
+                <td><strong>Live Ring-0 Unauthorized Execution</strong> (No KEK / Revoked Policy Epoch)</td>
+                <td><span class="badge badge--lime">Cryptographically Blocked</span> (256-bit PRF / AEAD)</td>
+                <td><span class="badge badge--lime">Cryptographically Blocked</span></td>
+                <td><span class="badge badge--lime">Cryptographically Blocked</span></td>
+              </tr>
+              <tr>
+                <td><strong>Live Ring-0 Canonical Weight Recovery</strong> (Exact indexing or <em>d</em>-width PyTorch/LoRA reuse from GPU trace)</td>
+                <td><span class="badge badge--lime">Defeated</span> (exact order &le; 1/<em>d</em>!; non-isometric + decoy gauge hides canonical <em>W</em>)</td>
+                <td><span class="badge badge--lime">Defeated</span> (+ chip-locked KEK unwrap)</td>
+                <td><span class="badge badge--lime">Hardware Encrypted</span> (zero white-box heuristics; Mode C-Lite PCIe cov = 0)</td>
+              </tr>
+              <tr>
+                <td><strong>Live Ring-0 Compiled Safeguard Removal</strong> (Stripping deepfake, consent, or policy gates from dumped matrices)</td>
+                <td><span class="badge badge--lime">Defeated</span> (entangled decoy-subspace parity gate stays active inside dumped matrices; constant/affine patches fail)</td>
+                <td><span class="badge badge--lime">Defeated</span> (+ monotonic rollback counters)</td>
+                <td><span class="badge badge--lime">Hardware Encrypted</span></td>
+              </tr>
+              <tr>
+                <td><strong>Live Ring-0 Whole-Bundle Functional Cloning</strong> (Running model <em>as-is</em> with safeguards &amp; watermark intact)</td>
+                <td>Possible while epoch is active (controlled via Space-Hard AONT, Split Policy-Epoch revocation &amp; multi-colluder Traitor Tracing)</td>
+                <td><span class="badge badge--lime">Device-Locked</span> (non-exportable SEP/TPM key blocks cross-host execution)</td>
+                <td><span class="badge badge--lime">Hardware Encrypted</span> (SEV-SNP / TDX + Mode C-Lite / H100 CC)</td>
               </tr>
             </tbody>
           </table>

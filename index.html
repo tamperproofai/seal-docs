@@ -101,21 +101,21 @@
     <main class="docs-main" id="main-content">
       <article class="doc-article">
         <header class="doc-header">
-          <div class="page-eyebrow">Get Started</div>
+          <div class="page-eyebrow">Get Started &middot; Seal 0.3.0</div>
           <h1>Seal Documentation</h1>
-          <p class="doc-lead">Compile ONNX, Safetensors/Hugging Face, and GGUF models into encrypted <code>.seal</code> packages and run protected local inference without exposing plaintext weights on disk or in bulk RAM. No TEE required.</p>
+          <p class="doc-lead">Compile Safetensors, Hugging Face, PyTorch, vLLM, ONNX, Apple MLX, and GGUF models into KEK-authorized <code>.seal</code> (<code>SEALPKG1</code>) packages and run near-1.0&times; protected local inference without exposing plaintext weights on disk, in host RAM, or in bulk VRAM &mdash; backed by <strong>20 Lean 4 formal proof modules (407 theorems)</strong> and <strong>46 automated cryptanalysis checks</strong>.</p>
         </header>
 
         <div class="card-grid card-grid--2">
           <a class="doc-card" href="./quickstart/">
             <div class="doc-card-eyebrow">5-Minute Setup</div>
             <div class="doc-card-title">Quickstart &rarr;</div>
-            <p class="doc-card-desc">Compile your first model into a <code>.seal</code> package and run verified local inference.</p>
+            <p class="doc-card-desc">Protect your first model with <code>seal protect</code>, verify fail-closed with <code>seal verify</code>, and run in-process or via <code>seal serve</code>.</p>
           </a>
           <a class="doc-card" href="./formats/">
-            <div class="doc-card-eyebrow">ONNX &middot; Safetensors &middot; GGUF</div>
+            <div class="doc-card-eyebrow">Safetensors &middot; PyTorch &middot; MLX &middot; GGUF &middot; vLLM &middot; ONNX</div>
             <div class="doc-card-title">Universal Model Formats &rarr;</div>
-            <p class="doc-card-desc">Format support matrix, automatic backend dispatch, and quantization parity across ONNX, Safetensors, and GGUF.</p>
+            <p class="doc-card-desc">Drop-in linear-operator integration across PyTorch, Transformers/Diffusers, Apple MLX (<code>@mx.compile</code>), <code>llama.cpp</code>, vLLM, ONNX, and C ABI.</p>
           </a>
           <a class="doc-card" href="./concepts/architecture/">
             <div class="doc-card-eyebrow">Core Concepts</div>

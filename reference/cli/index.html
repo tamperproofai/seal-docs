@@ -106,7 +106,7 @@
           <p class="doc-lead">One unified CLI for compiling models into encrypted <code>.seal</code> packages, running protected inference, managing offline licenses, and rolling out runtime updates.</p>
         </header>
 
-        <h2 id="commands">Commands at a Glance</h2>
+        <h2 id="commands">Commands at a Glance (<code>Seal 0.3.0</code>)</h2>
         <div class="table-wrap">
           <table class="doc-table">
             <thead>
@@ -117,48 +117,44 @@
             </thead>
             <tbody>
               <tr>
-                <td><code>seal compile</code></td>
-                <td>Compile an ONNX, SafeTensors, Hugging Face, or GGUF model into a self-contained <code>.seal</code> package.</td>
+                <td><code>seal doctor [--json]</code></td>
+                <td>Inspect native <code>libseal_plugin</code>, active HSE / CPU-TEE backend, engine plugins, and toolchain readiness.</td>
               </tr>
               <tr>
-                <td><code>seal run</code></td>
-                <td>Execute a local or <code>hf://</code> <code>.seal</code> package with automatic backend selection.</td>
+                <td><code>seal protect</code></td>
+                <td>Compile a Safetensors, Hugging Face directory / <code>hf://</code>, ONNX, or GGUF model into a KEK-authenticated <code>.seal</code> (<code>SEALPKG1</code>) container.</td>
+              </tr>
+              <tr>
+                <td><code>seal verify [--json]</code></td>
+                <td>Fail-closed cryptographic verification of a <code>.seal</code> / <code>.sealpkg</code> artifact (exit <code>0</code> pass, <code>3</code> tamper/unauthorized).</td>
               </tr>
               <tr>
                 <td><code>seal serve</code></td>
-                <td>Serve any <code>.seal</code> package behind a local OpenAI-compatible HTTP proxy with signed <code>X-Seal-Receipt</code> headers.</td>
+                <td>Serve any <code>.seal</code> package behind an OpenAI-compatible HTTP endpoint emitting signed <code>X-Seal-Receipt</code> headers.</td>
               </tr>
               <tr>
-                <td><code>seal attest-verify</code></td>
-                <td>Verify a Confidential Computing (AMD SEV-SNP + NVIDIA NRAS or Intel TDX + ITA) attestation bundle against a pinned policy.</td>
-              </tr>
-              <tr>
-                <td><code>seal lease-server</code></td>
-                <td>Start the Seal Lease Authority HTTP server (online Ed25519 leases, anti-rollback, and instant revocation).</td>
-              </tr>
-              <tr>
-                <td><code>seal issue-license</code></td>
-                <td>Issue a signed per-user offline <code>.seal-license</code> bound to a customer <code>host_req.json</code> and model build.</td>
-              </tr>
-              <tr>
-                <td><code>seal publish</code></td>
-                <td>Create a distribution bundle (<code>model.seal</code>, manifest, model card) with private keys isolated outside the output folder.</td>
+                <td><code>seal bench [--json]</code></td>
+                <td>Run local native-vs-sealed throughput (<code>tok/s</code>, latency) and numerical fidelity benchmarks.</td>
               </tr>
               <tr>
                 <td><code>seal push</code></td>
-                <td>Audit and upload a published bundle to Hugging Face Hub while automatically blocking private keys and native binaries.</td>
+                <td>Audit and publish encrypted <code>.seal</code> packages and model cards to Hugging Face Hub (blocking private keys).</td>
               </tr>
               <tr>
-                <td><code>seal export-hwid-req</code></td>
-                <td>Generate a hardware-binding request file (<code>host_req.json</code>) for air-gapped environments.</td>
+                <td><code>seal attest [--json]</code></td>
+                <td>Emit an honest CPU-TEE / HSE hardware attestation quote (<code>AMD_SEV_SNP</code>, <code>INTEL_TDX</code>, <code>APPLE_SEP</code>, <code>LINUX_TPM2</code>) binding 64-byte <code>report_data</code> to <code>(pubkey, nonce)</code>.</td>
               </tr>
               <tr>
-                <td><code>seal import-license</code></td>
-                <td>Verify and install an offline <code>.seal-license</code> file with owner-only permissions.</td>
+                <td><code>seal license</code></td>
+                <td>Export air-gapped hardware requests and issue/import signed offline <code>.seal-license</code> KEK envelopes.</td>
+              </tr>
+              <tr>
+                <td><code>seal lease-server</code></td>
+                <td>Start the Seal KEK Lease &amp; Split Policy-Epoch Authority HTTP server (<code>~4 KB</code> leases and instant epoch revocation).</td>
               </tr>
               <tr>
                 <td><code>seal ab-update</code></td>
-                <td>Stage, self-test, atomically activate, and auto-rollback native runtime binaries.</td>
+                <td>Stage, self-test, atomically activate, and auto-rollback <code>~280 KB</code> per-customer polymorphic <code>libseal_plugin</code> binaries.</td>
               </tr>
             </tbody>
           </table>

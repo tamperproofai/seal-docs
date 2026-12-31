@@ -101,31 +101,36 @@
     <main class="docs-main" id="main-content">
       <article class="doc-article">
         <header class="doc-header">
-          <div class="page-eyebrow">Security</div>
-          <h1>Benchmarks &amp; Verification</h1>
-          <p class="doc-lead">Measured GPU/CPU latency, real-world Hugging Face equivalence across 17 models, white-box &amp; black-box cryptanalysis results, and continuous autonomous AI red-teaming.</p>
+          <div class="page-eyebrow">Security &middot; Seal 0.3.0</div>
+          <h1>Benchmarks, Formal Proofs &amp; Verification</h1>
+          <p class="doc-lead">Near-1.0&times; upstream GPU/CPU plugin throughput, <strong>20 machine-checked Lean 4.37.1 proof modules (407 theorems, zero <code>sorry</code>)</strong>, <strong>46/46 hostile cryptanalysis &amp; live forensics checks</strong> (including live Ring-0 shader-dump, adaptive Jennrich/Sinkhorn/FastICA, and bisection-surgery / MLP-surrogate defenses), and continuous autonomous AI red-teaming.</p>
         </header>
 
-        <h2 id="benchmarks">Performance &amp; Fidelity Benchmarks</h2>
+        <h2 id="benchmarks">Performance, Formal Proof &amp; Cryptanalysis Summary</h2>
         <div class="table-wrap">
           <table class="doc-table">
             <thead>
               <tr>
-                <th>Benchmark</th>
+                <th>Benchmark / Assurance Gate</th>
                 <th>Measured Result</th>
                 <th>Fidelity / Security Gate</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Apple M4 Metal</strong> (<code>SmolLM2-135M</code>, <code>q8</code>)</td>
-                <td><strong><code>1.95&times;</code></strong> vs. PyTorch MPS (<code>1.46 s</code> vs. <code>0.75 s</code>)</td>
-                <td><code>6/6</code> next-token match; indistinguishable decoy timing</td>
+                <td><strong>Upstream GPU Linear-Op Plugins</strong> (<code>seal-llamacpp</code> &amp; <code>seal-mlx</code> C++ <code>mx.Primitive</code>)</td>
+                <td><strong><code>~0.95&times; &ndash; 1.08&times;</code></strong> native Metal throughput (LLM, Voice, Image DiT, Video DiT)</td>
+                <td>100% greedy bit-exact on GGUF; zero-copy <code>@mx.compile</code> fusion; opaque <code>tensor_id</code> only in <code>buffer(0)</code></td>
               </tr>
               <tr>
-                <td><strong>NVIDIA A100 CUDA</strong> (<code>SmolLM2-135M</code>, <code>q8</code>)</td>
-                <td><strong><code>1.89&times;</code></strong> vs. PyTorch CUDA (<code>26.5&times;</code> faster than CPU)</td>
-                <td><code>5/6</code> next-token match; indistinguishable decoy timing</td>
+                <td><strong>Lean 4.37.1 Formal Verification</strong> (<code>formal/SealProofs/</code>)</td>
+                <td><strong><code>20 modules &middot; 407 theorems</code></strong> (1,388 kernel declarations)</td>
+                <td><code>0 sorry</code>, <code>0 admit</code>, <code>0</code> custom axioms across lifecycle, split shares, Mode C-Lite PCIe, HSE, Space-Hard AONT, Traitor Tracing, Twin-Gate <code>GL_2</code> SwiGLU, Coupled Parity-Check &amp; Dormant Trapdoor ($I=0$) Reductions</td>
+              </tr>
+              <tr>
+                <td><strong>Hostile Cryptanalysis &amp; Live Forensics</strong> (<code>cryptanalysis/</code>)</td>
+                <td><strong><code>46 / 46 attacks defeated</code></strong> (+ 9/9 parity &amp; 6/6 live red-team)</td>
+                <td>NIST SP 800-22, DCA/HO-DCA/BGE, live <code>vmmap</code> RAM scan, Metal capture decoy, PCIe snooping, Jennrich 3rd-order tensor, Sinkhorn, FastICA, bisection normal surgery &amp; MLP surrogate resistance</td>
               </tr>
               <tr>
                 <td><strong>Compact <code>q4p</code> on Apple M4</strong></td>
