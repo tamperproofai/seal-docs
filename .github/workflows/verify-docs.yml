@@ -1,0 +1,31 @@
+name: Verify Docs Links, Code Snippets & Live HF Demos
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 8 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-docs-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-docs:
+    name: Docs Links, Anchors, Search Index, SDK/CLI Snippets & Live 7-Repo HF Audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run documentation & live Hugging Face SEALPKG1 audit
+        run: python3 .github/scripts/verify_docs.py --live-hf
