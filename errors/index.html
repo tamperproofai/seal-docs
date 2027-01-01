@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Error Codes (SEAL-E###) | Seal Docs</title>
   <meta name="description" content="Official Tamper Proof Seal diagnostic and exit-code reference for Error Codes (SEAL-E###).">
-  <link rel="canonical" href="https://docs.tamperproof.io/errors/">
+  <link rel="canonical" href="https://tamperproof.io/docs/errors/">
   <link rel="icon" href="../assets/favicon.svg?v=6" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -131,104 +131,104 @@
               <tr><th>Code</th><th>Exit</th><th>Domain</th><th>Summary</th></tr>
             </thead>
             <tbody>
-              <tr><td><a href="./SEAL-E101/"><code>SEAL-E101</code></a></td><td><code>2</code></td><td>Usage / Input</td><td>Missing path, invalid CLI arguments, or unrecognized flag</td></tr><tr><td><a href="./SEAL-E102/"><code>SEAL-E102</code></a></td><td><code>2</code></td><td>Usage / Format</td><td>Unsupported model format, incompatible backend, or malformed container geometry</td></tr><tr><td><a href="./SEAL-E103/"><code>SEAL-E103</code></a></td><td><code>2</code></td><td>Usage / Parameters</td><td>Invalid parameter value, key encoding, port, or missing `receipt_key`</td></tr><tr><td><a href="./SEAL-E104/"><code>SEAL-E104</code></a></td><td><code>2</code></td><td>Usage / Bundle Hygiene</td><td>Forbidden files detected in `seal push` directory</td></tr><tr><td><a href="./SEAL-E105/"><code>SEAL-E105</code></a></td><td><code>2</code></td><td>Usage / Disconnected Mode</td><td>Remote network operation blocked in strict `--offline` mode</td></tr><tr><td><a href="./SEAL-E201/"><code>SEAL-E201</code></a></td><td><code>3</code></td><td>Integrity</td><td>Attempted to load an unverified artifact boundary</td></tr><tr><td><a href="./SEAL-E202/"><code>SEAL-E202</code></a></td><td><code>3</code></td><td>Integrity</td><td>Invalid or unrecognized `SEALPKG1` container magic / version</td></tr><tr><td><a href="./SEAL-E203/"><code>SEAL-E203</code></a></td><td><code>3</code></td><td>Integrity</td><td>Cryptographic AEAD authentication or key-unwrap failure</td></tr><tr><td><a href="./SEAL-E204/"><code>SEAL-E204</code></a></td><td><code>3</code></td><td>Integrity</td><td>Artifact SHA-256 digest mismatch</td></tr><tr><td><a href="./SEAL-E205/"><code>SEAL-E205</code></a></td><td><code>3</code></td><td>Integrity / Receipts &amp; Attestation</td><td>Invalid `X-Seal-Receipt`, tampered response body, or TEE quote binding mismatch</td></tr><tr><td><a href="./SEAL-E206/"><code>SEAL-E206</code></a></td><td><code>3</code></td><td>Integrity / Receipts</td><td>Missing or expired `X-Seal-Receipt` / `event: seal_receipt` frame</td></tr><tr><td><a href="./SEAL-E301/"><code>SEAL-E301</code></a></td><td><code>4</code></td><td>Runtime</td><td>Native `libseal_plugin` runtime library missing or unloadable</td></tr><tr><td><a href="./SEAL-E302/"><code>SEAL-E302</code></a></td><td><code>4</code></td><td>Runtime / Serving</td><td>Serving backend (`llama-server`) or proxy startup/readiness failure</td></tr><tr><td><a href="./SEAL-E303/"><code>SEAL-E303</code></a></td><td><code>4</code></td><td>Runtime / Dependencies</td><td>Missing optional runtime integration dependency</td></tr><tr><td><a href="./SEAL-E304/"><code>SEAL-E304</code></a></td><td><code>4</code></td><td>Runtime / Execution</td><td>Backend model compilation, I/O, or benchmark execution failure</td></tr><tr><td><a href="./SEAL-E401/"><code>SEAL-E401</code></a></td><td><code>5</code></td><td>Policy / Licensing</td><td>Offline `.seal-license`, online lease, or A/B candidate policy rejection</td></tr><tr><td><a href="./SEAL-E402/"><code>SEAL-E402</code></a></td><td><code>5</code></td><td>Policy / Attestation</td><td>Remote CPU-TEE attestation quote rejected by policy</td></tr><tr><td><a href="./SEAL-E403/"><code>SEAL-E403</code></a></td><td><code>5</code></td><td>Policy / Enterprise Packaging</td><td>Enterprise Lease Authority server requires enterprise deployment package</td></tr><tr><td><a href="./SEAL-E501/"><code>SEAL-E501</code></a></td><td><code>4</code></td><td>Internal</td><td>Unexpected internal runtime exception (wrapped fail-closed)</td></tr>
+              <tr><td><a href="./SEAL-E101/"><code>SEAL-E101</code></a></td><td><code>2</code></td><td>Usage / Input</td><td>Missing path, invalid CLI arguments, or unrecognized flag</td></tr><tr><td><a href="./SEAL-E102/"><code>SEAL-E102</code></a></td><td><code>2</code></td><td>Usage / Format</td><td>Unsupported model format, incompatible backend, or malformed container geometry</td></tr><tr><td><a href="./SEAL-E103/"><code>SEAL-E103</code></a></td><td><code>2</code></td><td>Usage / Parameters</td><td>Invalid parameter value, key encoding, port, or missing `receipt_key`</td></tr><tr><td><a href="./SEAL-E104/"><code>SEAL-E104</code></a></td><td><code>2</code></td><td>Usage / Bundle Hygiene</td><td>Forbidden plaintext or secret files detected in distribution bundle</td></tr><tr><td><a href="./SEAL-E105/"><code>SEAL-E105</code></a></td><td><code>2</code></td><td>Usage / Disconnected Mode</td><td>Remote network operation blocked in strict `--offline` mode</td></tr><tr><td><a href="./SEAL-E201/"><code>SEAL-E201</code></a></td><td><code>3</code></td><td>Integrity</td><td>Attempted to load an unverified artifact boundary</td></tr><tr><td><a href="./SEAL-E202/"><code>SEAL-E202</code></a></td><td><code>3</code></td><td>Integrity</td><td>Invalid or unrecognized `SEALPKG1` container magic / version</td></tr><tr><td><a href="./SEAL-E203/"><code>SEAL-E203</code></a></td><td><code>3</code></td><td>Integrity</td><td>Cryptographic AEAD authentication or key-unwrap failure</td></tr><tr><td><a href="./SEAL-E204/"><code>SEAL-E204</code></a></td><td><code>3</code></td><td>Integrity</td><td>Artifact SHA-256 digest mismatch</td></tr><tr><td><a href="./SEAL-E205/"><code>SEAL-E205</code></a></td><td><code>3</code></td><td>Integrity / Receipts &amp; Attestation</td><td>Invalid `X-Seal-Receipt`, tampered response body, or TEE quote binding mismatch</td></tr><tr><td><a href="./SEAL-E206/"><code>SEAL-E206</code></a></td><td><code>3</code></td><td>Integrity / Receipts</td><td>Missing or expired `X-Seal-Receipt` / `event: seal_receipt` frame</td></tr><tr><td><a href="./SEAL-E301/"><code>SEAL-E301</code></a></td><td><code>4</code></td><td>Runtime</td><td>Native `libseal_plugin` runtime library missing or unloadable</td></tr><tr><td><a href="./SEAL-E302/"><code>SEAL-E302</code></a></td><td><code>4</code></td><td>Runtime / Serving</td><td>Serving backend (`llama-server`) or proxy startup/readiness failure</td></tr><tr><td><a href="./SEAL-E303/"><code>SEAL-E303</code></a></td><td><code>4</code></td><td>Runtime / Dependencies</td><td>Missing optional runtime integration dependency</td></tr><tr><td><a href="./SEAL-E304/"><code>SEAL-E304</code></a></td><td><code>4</code></td><td>Runtime / Execution</td><td>Backend model compilation, I/O, or benchmark execution failure</td></tr><tr><td><a href="./SEAL-E401/"><code>SEAL-E401</code></a></td><td><code>5</code></td><td>Policy / Licensing</td><td>Offline `.seal-license`, online lease, or A/B candidate policy rejection</td></tr><tr><td><a href="./SEAL-E402/"><code>SEAL-E402</code></a></td><td><code>5</code></td><td>Policy / Attestation</td><td>Remote CPU-TEE attestation quote rejected by policy</td></tr><tr><td><a href="./SEAL-E403/"><code>SEAL-E403</code></a></td><td><code>5</code></td><td>Policy / Commercial Packaging</td><td>Commercial Publisher SDK or Enterprise Lease Authority package required</td></tr><tr><td><a href="./SEAL-E501/"><code>SEAL-E501</code></a></td><td><code>4</code></td><td>Internal</td><td>Unexpected internal runtime exception (wrapped fail-closed)</td></tr>
             </tbody>
           </table>
         </div>
 
         
         <h2 id="SEAL-E101"><code>SEAL-E101</code> — Missing path, invalid CLI arguments, or unrecognized flag</h2>
-        <p><strong>Domain:</strong> Usage / Input &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E101/"><code>https://docs.tamperproof.io/errors/SEAL-E101</code></a></p>
+        <p><strong>Domain:</strong> Usage / Input &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E101/"><code>https://tamperproof.io/docs/errors/SEAL-E101</code></a></p>
         <p><strong>Why it happens:</strong> The CLI or SDK received an unknown flag, missing model/file path, or empty publish directory.</p>
         <p><strong>How to resolve:</strong> Run `seal --help` or `seal &lt;command&gt; --help` to inspect supported flags, and verify that input paths exist.</p>
     
         <h2 id="SEAL-E102"><code>SEAL-E102</code> — Unsupported model format, incompatible backend, or malformed container geometry</h2>
-        <p><strong>Domain:</strong> Usage / Format &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E102/"><code>https://docs.tamperproof.io/errors/SEAL-E102</code></a></p>
+        <p><strong>Domain:</strong> Usage / Format &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E102/"><code>https://tamperproof.io/docs/errors/SEAL-E102</code></a></p>
         <p><strong>Why it happens:</strong> The input model is an unsafe pickle file (`.pt`/`.pth`/`.pkl`), an unsupported extension, or incompatible with the chosen `--backend`.</p>
         <p><strong>How to resolve:</strong> Convert weights to `.safetensors`, `.gguf`, or `.onnx`, and match `--backend auto|llama-server|safetensors|pytorch|vllm|onnx`.</p>
     
         <h2 id="SEAL-E103"><code>SEAL-E103</code> — Invalid parameter value, key encoding, port, or missing `receipt_key`</h2>
-        <p><strong>Domain:</strong> Usage / Parameters &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E103/"><code>https://docs.tamperproof.io/errors/SEAL-E103</code></a></p>
+        <p><strong>Domain:</strong> Usage / Parameters &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E103/"><code>https://tamperproof.io/docs/errors/SEAL-E103</code></a></p>
         <p><strong>Why it happens:</strong> A hexadecimal key (`--receipt-key-hex`, `SEAL_KEK_HEX`, `--nonce`), TCP port, context length, or verified `seal.Client` `receipt_key` was invalid or omitted.</p>
         <p><strong>How to resolve:</strong> Pass a 64-character hex key (`openssl rand -hex 32`), valid TCP port (`1..65535`), or explicit `allow_unverified=True` only for unverified development endpoints.</p>
     
-        <h2 id="SEAL-E104"><code>SEAL-E104</code> — Forbidden files detected in `seal push` directory</h2>
-        <p><strong>Domain:</strong> Usage / Bundle Hygiene &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E104/"><code>https://docs.tamperproof.io/errors/SEAL-E104</code></a></p>
-        <p><strong>Why it happens:</strong> The target directory contains private key files (`*_keys.json`, `*.key`), plaintext weights (`.safetensors`, `.onnx`), pickle files, or native binaries.</p>
-        <p><strong>How to resolve:</strong> Remove all plaintext weights, private keys, and binaries before pushing, and audit first with `seal push &lt;dir&gt; --hf-repo &lt;org/repo&gt; --dry-run`.</p>
+        <h2 id="SEAL-E104"><code>SEAL-E104</code> — Forbidden plaintext or secret files detected in distribution bundle</h2>
+        <p><strong>Domain:</strong> Usage / Bundle Hygiene &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E104/"><code>https://tamperproof.io/docs/errors/SEAL-E104</code></a></p>
+        <p><strong>Why it happens:</strong> The distribution directory contains private key files (`*_keys.json`, `*.key`), plaintext weights (`.safetensors`, `.onnx`), pickle files, or native binaries.</p>
+        <p><strong>How to resolve:</strong> Ensure distribution directories contain only `.sealpkg` / `.seal.gguf` artifacts and public tokenizer or config JSON files.</p>
     
         <h2 id="SEAL-E105"><code>SEAL-E105</code> — Remote network operation blocked in strict `--offline` mode</h2>
-        <p><strong>Domain:</strong> Usage / Disconnected Mode &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E105/"><code>https://docs.tamperproof.io/errors/SEAL-E105</code></a></p>
-        <p><strong>Why it happens:</strong> `--offline` or `SEAL_OFFLINE=1` is active while a remote `hf://` URI, non-loopback `--lease-url`, or remote `seal push` was requested.</p>
+        <p><strong>Domain:</strong> Usage / Disconnected Mode &middot; <strong>Exit Code:</strong> <code>2</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E105/"><code>https://tamperproof.io/docs/errors/SEAL-E105</code></a></p>
+        <p><strong>Why it happens:</strong> `--offline` or `SEAL_OFFLINE=1` is active while a remote `hf://` URI or non-loopback `--lease-url` was requested.</p>
         <p><strong>How to resolve:</strong> Pre-stage local `.sealpkg` / `.seal.gguf` bundles and use `--license &lt;file.seal-license&gt;` for air-gapped operation.</p>
     
         <h2 id="SEAL-E201"><code>SEAL-E201</code> — Attempted to load an unverified artifact boundary</h2>
-        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E201/"><code>https://docs.tamperproof.io/errors/SEAL-E201</code></a></p>
+        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E201/"><code>https://tamperproof.io/docs/errors/SEAL-E201</code></a></p>
         <p><strong>Why it happens:</strong> An unverified or non-`VerifiedArtifact` object reached a strict verified-load boundary.</p>
         <p><strong>How to resolve:</strong> Call `artifact = seal.verify(path)` first and pass `artifact` to `seal.load(artifact)`.</p>
     
         <h2 id="SEAL-E202"><code>SEAL-E202</code> — Invalid or unrecognized `SEALPKG1` container magic / version</h2>
-        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E202/"><code>https://docs.tamperproof.io/errors/SEAL-E202</code></a></p>
+        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E202/"><code>https://tamperproof.io/docs/errors/SEAL-E202</code></a></p>
         <p><strong>Why it happens:</strong> The file header does not start with `SEALPKG1` v1 or has invalid header bounds.</p>
-        <p><strong>How to resolve:</strong> Re-protect the source model with `seal protect &lt;model&gt; -o &lt;output&gt;` using Seal `0.4.0+`.</p>
+        <p><strong>How to resolve:</strong> Download an unmodified `0.4.0+` `SEALPKG1` bundle (`.sealpkg` or `.seal.gguf`) or obtain an updated `0.4.0+` package from the model publisher.</p>
     
         <h2 id="SEAL-E203"><code>SEAL-E203</code> — Cryptographic AEAD authentication or key-unwrap failure</h2>
-        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E203/"><code>https://docs.tamperproof.io/errors/SEAL-E203</code></a></p>
+        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E203/"><code>https://tamperproof.io/docs/errors/SEAL-E203</code></a></p>
         <p><strong>Why it happens:</strong> At least 1 bit of ciphertext, header metadata, or wrapped DEK was modified, or the hardware/explicit KEK does not match this host.</p>
         <p><strong>How to resolve:</strong> Restore an unmodified `.sealpkg` / `.seal.gguf` bundle and ensure hardware-binding (`--bind-hardware` vs portable) matches the target machine.</p>
     
         <h2 id="SEAL-E204"><code>SEAL-E204</code> — Artifact SHA-256 digest mismatch</h2>
-        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E204/"><code>https://docs.tamperproof.io/errors/SEAL-E204</code></a></p>
+        <p><strong>Domain:</strong> Integrity &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E204/"><code>https://tamperproof.io/docs/errors/SEAL-E204</code></a></p>
         <p><strong>Why it happens:</strong> The verified file&#x27;s SHA-256 digest did not match `--expected-sha256` or the active A/B runtime slot&#x27;s pinned SHA-256.</p>
         <p><strong>How to resolve:</strong> Compare the artifact SHA-256 against your release manifest and re-transfer the clean bundle.</p>
     
         <h2 id="SEAL-E205"><code>SEAL-E205</code> — Invalid `X-Seal-Receipt`, tampered response body, or TEE quote binding mismatch</h2>
-        <p><strong>Domain:</strong> Integrity / Receipts &amp; Attestation &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E205/"><code>https://docs.tamperproof.io/errors/SEAL-E205</code></a></p>
+        <p><strong>Domain:</strong> Integrity / Receipts &amp; Attestation &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E205/"><code>https://tamperproof.io/docs/errors/SEAL-E205</code></a></p>
         <p><strong>Why it happens:</strong> HMAC-SHA256 verification of `X-Seal-Receipt` (or `sse-event-v1` stream hash), Mode C `report_data` `(pubkey, nonce)` binding, or one-time PCIe ticket check failed.</p>
         <p><strong>How to resolve:</strong> Verify `receipt_key` matches `--receipt-key-hex` on `seal serve` and inspect the network path for proxy body modification or replay.</p>
     
         <h2 id="SEAL-E206"><code>SEAL-E206</code> — Missing or expired `X-Seal-Receipt` / `event: seal_receipt` frame</h2>
-        <p><strong>Domain:</strong> Integrity / Receipts &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E206/"><code>https://docs.tamperproof.io/errors/SEAL-E206</code></a></p>
+        <p><strong>Domain:</strong> Integrity / Receipts &middot; <strong>Exit Code:</strong> <code>3</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E206/"><code>https://tamperproof.io/docs/errors/SEAL-E206</code></a></p>
         <p><strong>Why it happens:</strong> The HTTP response or SSE stream completed without a signed Seal execution receipt, or the receipt timestamp exceeded `max_age_seconds`.</p>
         <p><strong>How to resolve:</strong> Route requests through `seal serve` (not raw unproxied backend ports) with `--receipt-key-hex` configured and clocks synchronized.</p>
     
         <h2 id="SEAL-E301"><code>SEAL-E301</code> — Native `libseal_plugin` runtime library missing or unloadable</h2>
-        <p><strong>Domain:</strong> Runtime &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E301/"><code>https://docs.tamperproof.io/errors/SEAL-E301</code></a></p>
+        <p><strong>Domain:</strong> Runtime &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E301/"><code>https://tamperproof.io/docs/errors/SEAL-E301</code></a></p>
         <p><strong>Why it happens:</strong> `libseal_plugin.{dylib,so}` could not be located or failed dynamic symbol resolution.</p>
         <p><strong>How to resolve:</strong> Reinstall a supported `tamperproof` platform wheel (`pip install --force-reinstall tamperproof`) or run `make build` in a source checkout.</p>
     
         <h2 id="SEAL-E302"><code>SEAL-E302</code> — Serving backend (`llama-server`) or proxy startup/readiness failure</h2>
-        <p><strong>Domain:</strong> Runtime / Serving &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E302/"><code>https://docs.tamperproof.io/errors/SEAL-E302</code></a></p>
+        <p><strong>Domain:</strong> Runtime / Serving &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E302/"><code>https://tamperproof.io/docs/errors/SEAL-E302</code></a></p>
         <p><strong>Why it happens:</strong> `llama-server` was not found, failed to bind the requested port, or exited before `/health/ready` returned HTTP 200.</p>
         <p><strong>How to resolve:</strong> Run `seal doctor`, verify the port is free, and check backend flags passed after `--`.</p>
     
         <h2 id="SEAL-E303"><code>SEAL-E303</code> — Missing optional runtime integration dependency</h2>
-        <p><strong>Domain:</strong> Runtime / Dependencies &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E303/"><code>https://docs.tamperproof.io/errors/SEAL-E303</code></a></p>
+        <p><strong>Domain:</strong> Runtime / Dependencies &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E303/"><code>https://tamperproof.io/docs/errors/SEAL-E303</code></a></p>
         <p><strong>Why it happens:</strong> An optional Python/framework package (`huggingface_hub`, `onnx`, `onnxruntime`, `safetensors`, `torch`, or `mlx`) required for the requested operation is not installed.</p>
         <p><strong>How to resolve:</strong> Install the matching extra, e.g. `pip install &#x27;tamperproof[all]&#x27;` or `pip install &#x27;tamperproof[apple]&#x27;`.</p>
     
         <h2 id="SEAL-E304"><code>SEAL-E304</code> — Backend model compilation, I/O, or benchmark execution failure</h2>
-        <p><strong>Domain:</strong> Runtime / Execution &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E304/"><code>https://docs.tamperproof.io/errors/SEAL-E304</code></a></p>
+        <p><strong>Domain:</strong> Runtime / Execution &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E304/"><code>https://tamperproof.io/docs/errors/SEAL-E304</code></a></p>
         <p><strong>Why it happens:</strong> Filesystem permissions, insufficient disk space, or a native tensor encryption/matmul call failed.</p>
         <p><strong>How to resolve:</strong> Verify destination write permissions, free disk space, and run `seal doctor`.</p>
     
         <h2 id="SEAL-E401"><code>SEAL-E401</code> — Offline `.seal-license`, online lease, or A/B candidate policy rejection</h2>
-        <p><strong>Domain:</strong> Policy / Licensing &middot; <strong>Exit Code:</strong> <code>5</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E401/"><code>https://docs.tamperproof.io/errors/SEAL-E401</code></a></p>
+        <p><strong>Domain:</strong> Policy / Licensing &middot; <strong>Exit Code:</strong> <code>5</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E401/"><code>https://tamperproof.io/docs/errors/SEAL-E401</code></a></p>
         <p><strong>Why it happens:</strong> The `.seal-license` Ed25519 signature, expiration timestamp, required fields, Lease Authority response, or A/B runtime SHA-256 failed policy validation.</p>
         <p><strong>How to resolve:</strong> Import a valid, non-expired Ed25519-signed `.seal-license` or verify `--lease-url` connectivity.</p>
     
         <h2 id="SEAL-E402"><code>SEAL-E402</code> — Remote CPU-TEE attestation quote rejected by policy</h2>
-        <p><strong>Domain:</strong> Policy / Attestation &middot; <strong>Exit Code:</strong> <code>5</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E402/"><code>https://docs.tamperproof.io/errors/SEAL-E402</code></a></p>
+        <p><strong>Domain:</strong> Policy / Attestation &middot; <strong>Exit Code:</strong> <code>5</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E402/"><code>https://tamperproof.io/docs/errors/SEAL-E402</code></a></p>
         <p><strong>Why it happens:</strong> The hardware TEE type (`host-hw-uuid` vs `sev-snp`/`tdx`), `debug_mode`, `platform_smt`, `migration_agent`, or GPU CC evidence violated the pinned policy JSON.</p>
         <p><strong>How to resolve:</strong> Deploy on an approved Confidential VM (`AMD SEV-SNP` / `Intel TDX`) or pass an explicit host-tier policy JSON for local testing.</p>
     
-        <h2 id="SEAL-E403"><code>SEAL-E403</code> — Enterprise Lease Authority server requires enterprise deployment package</h2>
-        <p><strong>Domain:</strong> Policy / Enterprise Packaging &middot; <strong>Exit Code:</strong> <code>5</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E403/"><code>https://docs.tamperproof.io/errors/SEAL-E403</code></a></p>
-        <p><strong>Why it happens:</strong> `seal lease-server` was invoked from the client CLI without the enterprise Lease Authority service image.</p>
-        <p><strong>How to resolve:</strong> Deploy the enterprise Lease Authority container (`deploy/Dockerfile.lease`) or contact `support@tamperproof.io`.</p>
+        <h2 id="SEAL-E403"><code>SEAL-E403</code> — Commercial Publisher SDK or Enterprise Lease Authority package required</h2>
+        <p><strong>Domain:</strong> Policy / Commercial Packaging &middot; <strong>Exit Code:</strong> <code>5</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E403/"><code>https://tamperproof.io/docs/errors/SEAL-E403</code></a></p>
+        <p><strong>Why it happens:</strong> A commercial model-packaging command or the Enterprise Lease Authority service was invoked on the Public Runtime edition of `seal`.</p>
+        <p><strong>How to resolve:</strong> Use the Public Runtime (`seal models`, `seal verify`, `seal serve`) to run pre-sealed models, or request a commercial Publisher SDK / Enterprise Lease Authority license at `https://tamperproof.io/contact/`.</p>
     
         <h2 id="SEAL-E501"><code>SEAL-E501</code> — Unexpected internal runtime exception (wrapped fail-closed)</h2>
-        <p><strong>Domain:</strong> Internal &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E501/"><code>https://docs.tamperproof.io/errors/SEAL-E501</code></a></p>
+        <p><strong>Domain:</strong> Internal &middot; <strong>Exit Code:</strong> <code>4</code> &middot; <strong>Permalink:</strong> <a href="./SEAL-E501/"><code>https://tamperproof.io/docs/errors/SEAL-E501</code></a></p>
         <p><strong>Why it happens:</strong> An unexpected internal error was caught at the CLI/FFI boundary and converted into a sanitized fail-closed diagnostic.</p>
         <p><strong>How to resolve:</strong> Run `seal doctor --json --redact` and attach the redacted JSON envelope when reporting the issue.</p>
     

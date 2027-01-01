@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SEAL-E105 — Remote network operation blocked in strict `--offline` mode | Seal Docs</title>
   <meta name="description" content="Official Tamper Proof Seal diagnostic and exit-code reference for SEAL-E105 — Remote network operation blocked in strict `--offline` mode.">
-  <link rel="canonical" href="https://docs.tamperproof.io/errors/SEAL-E105/">
+  <link rel="canonical" href="https://tamperproof.io/docs/errors/SEAL-E105/">
   <link rel="icon" href="../../assets/favicon.svg?v=6" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -109,7 +109,7 @@
         </header>
 
         <h2 id="why">Why This Happens</h2>
-        <p>`--offline` or `SEAL_OFFLINE=1` is active while a remote `hf://` URI, non-loopback `--lease-url`, or remote `seal push` was requested.</p>
+        <p>`--offline` or `SEAL_OFFLINE=1` is active while a remote `hf://` URI or non-loopback `--lease-url` was requested.</p>
 
         <h2 id="fix">How to Resolve</h2>
         <p>Pre-stage local `.sealpkg` / `.seal.gguf` bundles and use `--license &lt;file.seal-license&gt;` for air-gapped operation.</p>
@@ -122,7 +122,7 @@
   "exit_code": 2,
   "error": {
     "code": "SEAL-E105",
-    "docs_url": "https://docs.tamperproof.io/errors/SEAL-E105",
+    "docs_url": "https://tamperproof.io/docs/errors/SEAL-E105",
     "exit_code": 2
   }
 }</code></pre>

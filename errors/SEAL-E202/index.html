@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SEAL-E202 — Invalid or unrecognized `SEALPKG1` container magic / version | Seal Docs</title>
   <meta name="description" content="Official Tamper Proof Seal diagnostic and exit-code reference for SEAL-E202 — Invalid or unrecognized `SEALPKG1` container magic / version.">
-  <link rel="canonical" href="https://docs.tamperproof.io/errors/SEAL-E202/">
+  <link rel="canonical" href="https://tamperproof.io/docs/errors/SEAL-E202/">
   <link rel="icon" href="../../assets/favicon.svg?v=6" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,7 +112,7 @@
         <p>The file header does not start with `SEALPKG1` v1 or has invalid header bounds.</p>
 
         <h2 id="fix">How to Resolve</h2>
-        <p>Re-protect the source model with `seal protect &lt;model&gt; -o &lt;output&gt;` using Seal `0.4.0+`.</p>
+        <p>Download an unmodified `0.4.0+` `SEALPKG1` bundle (`.sealpkg` or `.seal.gguf`) or obtain an updated `0.4.0+` package from the model publisher.</p>
 
         <h2 id="json">Structured JSON Envelope (<code>--json</code>)</h2>
         <p>When <code>--json</code> is passed, Seal emits a versioned <code>schema_version: "1"</code> diagnostic envelope on <code>stdout</code> (never leaking hex secrets, bearer tokens, or local user paths) and exits with code <code>3</code>:</p>
@@ -122,7 +122,7 @@
   "exit_code": 3,
   "error": {
     "code": "SEAL-E202",
-    "docs_url": "https://docs.tamperproof.io/errors/SEAL-E202",
+    "docs_url": "https://tamperproof.io/docs/errors/SEAL-E202",
     "exit_code": 3
   }
 }</code></pre>
